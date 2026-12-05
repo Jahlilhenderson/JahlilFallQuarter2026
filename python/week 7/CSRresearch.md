@@ -1,6 +1,6 @@
 Company - Netflix 
 
-Project Template - Trivia
+Project Template - Report Card
 
 Corporate Social Responsibility
 
